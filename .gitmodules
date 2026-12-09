@@ -12,7 +12,7 @@
 	url = git@github.com:seanergys/seanerbus-cpp.git
 [submodule "database"]
 	path = database
-	url = git@github.com:seanergys/seanerbus-hta.git
+	url = git@github.com:seanergys/hta-database-daemon.git
 [submodule "bindings/rust"]
 	path = bindings/rust
 	url = git@github.com:seanergys/seanerbus-rs
