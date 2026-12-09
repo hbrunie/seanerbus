@@ -1,24 +1,24 @@
 [submodule "msg/schemas"]
 	path = msg/schemas
-	url = git@gitlab.seanergys.fz-juelich.de:software/seanerbus-msg.git
+	url = git@github.com:seanergys/seanerbus-msg.git
 [submodule "bindings/python"]
 	path = bindings/python
-	url = git@gitlab.seanergys.fz-juelich.de:software/seanerbus-py.git
+	url = git@github.com:seanergys/seanerbus-py.git
 [submodule "cli"]
 	path = cli
-	url = git@gitlab.seanergys.fz-juelich.de:software/seanerbus-cli.git
+	url = git@github.com:seanergys/seanerbus-cli.git
 [submodule "bindings/cpp"]
 	path = bindings/cpp
-	url = git@gitlab.seanergys.fz-juelich.de:software/seanerbus-cpp.git
+	url = git@github.com:seanergys/seanerbus-cpp.git
 [submodule "database"]
 	path = database
-	url = git@gitlab.seanergys.fz-juelich.de:software/seanerbus-hta.git
+	url = git@github.com:seanergys/seanerbus-hta.git
 [submodule "bindings/rust"]
 	path = bindings/rust
-	url = git@gitlab.seanergys.fz-juelich.de:software/seanerbus-rs
+	url = git@github.com:seanergys/seanerbus-rs
 [submodule "naming_scheme"]
 	path = naming_scheme
-	url = git@gitlab.seanergys.fz-juelich.de:software/seanerbus-naming-service.git
+	url = git@github.com:seanergys/seanerbus-naming-service.git
 [submodule "server"]
 	path = server
-	url = git@gitlab.seanergys.fz-juelich.de:software/seanerbroker.git
+    url = git@github.com:seanergys/seanerbroker.git
